@@ -1,0 +1,12 @@
+services:
+  dynamodb:
+    image: amazon/dynamodb-local:latest
+    working_dir: /home/dynamodblocal
+    command: "-jar DynamoDBLocal.jar -sharedDb -dbPath ./data"
+    ports:
+      - "127.0.0.1:8002:8000"
+    volumes:
+      - stock-dynamodb-data:/home/dynamodblocal/data
+
+volumes:
+  stock-dynamodb-data:
