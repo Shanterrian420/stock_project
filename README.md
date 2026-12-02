@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# stock_project
-=======
 # Stock Lookup
 
 An application for looking up U.S. stocks by ticker, comparing valuation metrics, and saving favorites by industry. 
@@ -99,4 +96,4 @@ Press **Ctrl+C** in the Express and Vite terminals. From the repository root, ru
 ## Technologies Used
 
 React, Vite, Node.js, Express, `yahoo-finance2`, AWS SDK for JavaScript v3, DynamoDB Local, Docker Compose, and GitHub.
->>>>>>> partner/main
+
